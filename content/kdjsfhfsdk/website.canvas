@@ -1,0 +1,17 @@
+{
+	"nodes":[
+		{"id":"d5a07f342b3fb390","type":"file","file":"Untitled 1.md","x":143,"y":532,"width":617,"height":708},
+		{"id":"8f8a3d14ed535d83","type":"text","text":"fdjhfkjfhjkczh\ndf","x":256,"y":-218,"width":250,"height":60},
+		{"id":"ee05f433cfb42ee2","type":"text","text":"sfsfddxczxcsfd","x":374,"y":-70,"width":250,"height":60},
+		{"id":"ea731b4bfa6d6a4c","type":"text","text":"\nhttps://www.youtube.com/watch?v=p6xjqBBHFzw&list=RDp6xjqBBHFzw\n","x":-97,"y":-55,"width":297,"height":235},
+		{"id":"0b58718e54965bdf","type":"text","text":"https://youtu.be/p6xjqBBHFzw?list=RDp6xjqBBHFzw","x":-97,"y":-232,"width":250,"height":88},
+		{"id":"682fbebdd4b56995","type":"file","file":"Welcome.md","x":256,"y":40,"width":524,"height":400},
+		{"id":"742d920d6f44e86e","type":"file","file":"kdjsfhfsdk/hfjhfhj.md","x":-280,"y":260,"width":400,"height":272},
+		{"id":"4b10661b148c8038","type":"text","text":"test","x":-489,"y":-240,"width":250,"height":60},
+		{"id":"3f4ddeaac338b18f","type":"text","text":"gkjnfgjlnhfg","x":-597,"y":-59,"width":250,"height":60},
+		{"id":"fba21ccde71faa7c","type":"text","text":"mghcv","x":-529,"y":70,"width":250,"height":60},
+		{"id":"be9978f4c4fe2b2c","x":-472,"y":640,"width":472,"height":254,"type":"file","file":"d8c05cfdd56974db070eda954e63d485.webp"},
+		{"id":"34bdec5a94b7d965","x":-242,"y":1061,"width":250,"height":339,"type":"text","text":"https://www.youtube.com/watch?v=zGFroBGud7w\nTitle: Turn Your Obsidian Notes Into A Website\nAuthor: isak\nThumbnail: https://i.ytimg.com/vi/zGFroBGud7w/mqdefault.jpg\nAuthorUrl: https://www.youtube.com/@isak"}
+	],
+	"edges":[]
+}
